@@ -1,0 +1,6 @@
+@PC212206.U202416903.Clerky.Platform_HostAddress = http://localhost:5105
+
+GET {{PC212206.U202416903.Clerky.Platform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
